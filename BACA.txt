@@ -1,17 +1,17 @@
 
 ==============================
-  BACKGROUND APP SLAYER 5.0.5
+  BACKGROUND APP SLAYER 5.1.4
 ==============================
 
 Hai user cerdas! Selamat datang di era baru pembantai aplikasi latar belakang!
 
-Modul ini bernama **Background App Slayer (BAS)**, versi 5.0.5 — pembaruan besar dari modul lama SmartAppClose.
+Modul ini bernama **Background App Slayer (BAS)**, versi 5.1.4 — pembaruan besar dari modul lama SmartAppClose.
 Kalau kamu pernah merasa HP kamu lemot padahal cuma buka satu game, nah... inilah solusi sakti-nya!
 
 =================================
   KEUNGGULAN BAS vs SmartAppClose
 =================================
-- BAS 5.0.5 sudah modular! Gak perlu repot ganti skrip, cukup edit file `.txt`.
+- BAS 5.1.4 sudah modular! Gak perlu repot ganti skrip, cukup edit file `.txt`.
 - Terdapat 3 Mode Kerja: 
     • Mode 1 = Normal  (santai kayak di pantai)
     • Mode 2 = Aggressive (lebih ganas)
@@ -27,8 +27,8 @@ Kalau kamu pernah merasa HP kamu lemot padahal cuma buka satu game, nah... inila
 - Konfigurasi mudah lewat:
     • gamelist.txt     → isi package game yang kamu mainkan
     • whitelist.txt    → aplikasi yang ingin kamu lindungi (umum, semua mode)
-    • extreme.txt      → daftar aplikasi yang akan DILINDUNGI saat mode 3 (bukan dibunuh!)
-    • mode.txt         → pilih mode kerja (1, 2, atau 3)
+    • Extreme.txt      → daftar aplikasi yang akan DILINDUNGI saat mode 3 (bukan dibunuh!)
+    • config_mode/mode.txt         → pilih mode kerja (1, 2, atau 3)
 - File log di `/data/adb/modules/appslayer/log/` untuk tracking.
 
 ===========================
@@ -36,24 +36,24 @@ Kalau kamu pernah merasa HP kamu lemot padahal cuma buka satu game, nah... inila
 ===========================
 1. Flash lewat Magisk Manager / KernelSU / KSU Next:
     - Masuk ke Magisk > Modules > Install from storage
-    - Pilih zip modul BAS 5.0.5
+    - Pilih zip modul BAS 5.1.4
     - Reboot, selesai!
 
 2. Atur konfigurasi:
     - Buka folder `/data/adb/modules/appslayer/`
-    - Edit file `mode.txt` → isi dengan angka 1, 2, atau 3
+    - Edit file `config_mode/mode.txt` → isi dengan angka 1, 2, atau 3
     - Tambahkan game kamu ke `gamelist.txt` (pakai nama package)
     - Tambahkan aplikasi yang ingin dilindungi ke `whitelist.txt`
-    - Untuk mode Extreme (3), isi `extreme.txt` dengan package yang INGIN kamu lindungi.
+    - Untuk mode Extreme (3), isi `Extreme.txt` dengan package yang INGIN kamu lindungi.
 
 ===========================
   ⚠️ PENTING! MODE EXTREME ⚠️
 ===========================
-Mode Extreme (3) akan membunuh semua aplikasi... KECUALI yang ada di `extreme.txt`  
-Jangan sekali-sekali hapus isi default di `extreme.txt`, itu bisa bikin sistem kamu kacau!
+Mode Extreme (3) akan membunuh semua aplikasi... KECUALI yang ada di `Extreme.txt`  
+Jangan sekali-sekali hapus isi default di `Extreme.txt`, itu bisa bikin sistem kamu kacau!
 
 Kalau kamu mau lindungi aplikasi tertentu saat pakai mode 3, cukup tambahkan package-nya:
-  → di baris PALING ATAS atau PALING BAWAH file `extreme.txt`
+  → di baris PALING ATAS atau PALING BAWAH file `Extreme.txt`
 
 ===========================
 |          ⚡ WARNING ⚡          |
