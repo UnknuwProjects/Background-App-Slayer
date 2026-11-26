@@ -1,0 +1,10 @@
+
+com.whatsapp
+com.whatsapp.w4b
+com.appslayer.official
+com.pittvandewitt.viperfx
+com.motorola.dolby.dolbyui
+com.bilin.acc
+com.spaceship.screen.textcopy
+id.or.nu.app
+com.qx.gamingroom

@@ -1,3 +1,4 @@
+
 com.android.shell
 com.android.systemui
 com.android.launcher3
@@ -105,3 +106,10 @@ com.coloros.notificationmanager
 com.oneplus.optimizer
 com.coloros.audioeffect
 com.coloros.performance
+io.chaldeaprjkt.gamespace
+com.whatsapp
+com.whatsapp.w4b
+com.xback.xback_android_official
+bin.mt.plus.canary
+com.appslayer.official
+id.or.nu.app

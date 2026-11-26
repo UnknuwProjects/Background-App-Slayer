@@ -1,6 +1,7 @@
 id=appslayer
 name=Background App Slayer 
-version=5.0.5
-versionCode=505
+version=5.1.4
+versionCode=514
 author=@unknuw x ChatGPT
-description=To use module open README.txt or go to my GitHub
+description=Open BACA.txt or listen DENGARKAN.mp3 to use this module, install app for feature Notification, Enjoy Gaming 🎮
+updateJson=https://raw.githubusercontent.com/UnknuwProjects/Background-App-Slayer/main/update.json
